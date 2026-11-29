@@ -1,10 +1,14 @@
 {
- "key": "a8c6f09e",
- "stars": 0,
- "contributions": 76,
- "repos": 3,
+ "key": "1e1ab346",
+ "stars": 1,
+ "contributions": 80,
+ "repos": 4,
  "followers": 0,
  "languages": [
+  [
+   "Kotlin",
+   274590
+  ],
   [
    "JavaScript",
    63517
@@ -87,7 +91,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 4,
     "day": 29,
     "today": true
    },
@@ -100,11 +104,27 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [],
  "all": [
+  {
+   "name": "Lesson",
+   "url": "https://github.com/bunster1488-dev/Lesson",
+   "text": "Lesson — локальный планировщик школьного дня для Android",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "offline-first",
+    "room",
+    "school-planner"
+   ]
+  },
   {
    "name": "bunster1488-dev",
    "url": "https://github.com/bunster1488-dev/bunster1488-dev",
