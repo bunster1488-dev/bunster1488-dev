@@ -1,5 +1,5 @@
 {
- "key": "da9224e3",
+ "key": "17740764",
  "stars": 1,
  "contributions": 266,
  "repos": 5,
@@ -126,9 +126,13 @@
    {
     "c": 0,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
