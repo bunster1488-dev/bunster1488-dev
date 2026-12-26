@@ -1,5 +1,5 @@
 {
- "key": "17740764",
+ "key": "3b930723",
  "stars": 1,
  "contributions": 266,
  "repos": 5,
@@ -146,7 +146,7 @@
    "url": "https://github.com/bunster1488-dev/tilcayo",
    "text": "Community-maintained Android game fork of narezy/tilcayo. New builds, events and fixes.",
    "fork": true,
-   "stars": 2,
+   "stars": 1,
    "language": "Kotlin",
    "topics": [
     "android",
